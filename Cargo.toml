@@ -1,0 +1,13 @@
+[package]
+name = "chip8-debugger"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+eframe = "0.32.0"
+egui = "0.32.0"
+egui-file-dialog = "0.11.0"
+minifb = "0.28.0"
+rand = "0.9.2"
+rfd = "0.15.4"
+tinyfiledialogs = "3.9.1"
